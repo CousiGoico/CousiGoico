@@ -67,6 +67,15 @@ I enjoy working throughout the software development lifecycle and am especially 
 
 </details>
 
+<details open>
+<summary><strong>AI & Productivity</strong></summary>
+<br>
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
+
+</details>
+
 ---
 
 ## Featured Projects
