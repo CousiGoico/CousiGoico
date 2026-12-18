@@ -1,401 +1,100 @@
+# Hi, I'm Javier Cousiño 👋
 
-# Hola, mundo! 👋  
+### Full-Stack Developer | .NET & ASP.NET Core | Blazor | Azure
 
+I'm a Full-Stack Developer at **Capgemini - Sogeti**, focused on building maintainable and accessible web applications across the frontend and backend.
 
-Soy Javier Cousiño y estoy trabajando como programador en Capgemini, en la unidad de Sogeti. Actualmente en mi trabajo realizo todo tipo de desarrollos tanto de FrontEnd como de Backend, por lo que me podría considerar un FullStack. No obstante, me siento más cómodo realizando proyectos en la parte del cliente con ASP.NET, Blazor, HTML, JS y CSS, entre otros. Intento añadir todo mi conocimiento tanto aquí en GitHub como en mi página web.
+I enjoy working throughout the software development lifecycle and am especially comfortable with **C#, ASP.NET, Blazor, JavaScript, and CSS**. I use GitHub to explore technologies, prototype ideas, and share practical experiments.
 
- 
-## 🧠 Tengo conocimientos en
+[![Portfolio](https://img.shields.io/badge/Portfolio-c0us1.net-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://c0us1.net/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Javier_Cousiño-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fco-javier-cousi%C3%B1o/)
 
-#### Frontend 
+---
 
-<table>
-	<tr>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/HTML5.svg" alt="HTML 5" title="HTML 5" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/JavaScript.svg" alt="JavaScript" title="JavaScript" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/jQuery.svg" alt="jQuery" title="jQuery" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/CSS3.svg" alt="CSS 3" title="CSS 3" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Bootstrap.svg" alt="Bootstrap" title="Bootstrap" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Angular.svg" alt="Angular" title="Angular" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/TypeScript.svg" alt="TypeScript" title="TypeScript" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Material-UI.svg" alt="Material UI" title="Material UI" /></td>
-		<td><img height="24" width="24" src="https://cdn.simpleicons.org/blazor/512BD4" alt="Blazor" title="Blazor" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Materialize.svg" alt="Materialize" title="Materialize" /></td>
-		<td><img height="24" width="24" src="https://avatars.githubusercontent.com/u/568561?s=280&v=4" alt="Telerik" title="Telerik" /></td>
-	</tr>
-</table>
+## About Me
 
-#### Backend 
+- Full-Stack Developer at **Capgemini - Sogeti**
+- Developing applications with the **.NET / ASP.NET / Blazor** ecosystem
+- Building web interfaces with Angular, JavaScript, and TypeScript
+- Working with Azure, Azure DevOps, SQL databases, APIs, and Git
+- Continuously learning and preparing for the **Microsoft AI-103** certification
+- Interested in clean code, developer tooling, and repeatable software delivery
 
-<table>
-	<tr>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/.NET.svg" alt=".Net" title=".Net" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/.NET-core.svg" alt=".Net Core" title=".Net Core" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Node.js.svg" alt="Node JS" title="Node JS" /></td>
-	</tr>
-</table>
+---
 
-#### Database 
+## Technologies
 
-<table>
-	<tr>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/png-shadow-512/Microsoft-SQL-Server.png" alt="Microsoft SQL Server" title="Microsoft SQL Server" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Azure-SQL-Database.svg" alt="Azure SQL Database" title="Azure SQL Database" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/png-shadow-512/Cosmos-BD.png" alt="Azure Cosmos DB" title="Azure Cosmos DB" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/PostgresSQL.svg" alt="Postgresql" title="Postgresql" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Oracle.svg" alt="Oracle" title="Oracle" /></td>
-	</tr>
-</table>
+<details open>
+<summary><strong>Frontend</strong></summary>
+<br>
 
-#### Cloud - hosting - ops  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-<table>
-	<tr>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Git.svg" alt="Git" title="Git" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Azure.svg" alt="Azure" title="Azure" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Azure-Devops.svg" alt="Azure DevOps" title="Azure DevOps" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/png-shadow-512/WordPress.png" alt="WordPress" title="WordPress" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/png-shadow-512/GitHub.png" alt="GitHub" title="GitHub" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/GitHub-Actions.svg" alt="GitHub Actions" title="GitHub Actions" /></td>
-		<td><img height="24" width="24" src="https://cdn.simpleicons.org/GitHubCopilot/FFFFFF" alt="GitHub Copilot" title="GitHub Copilot" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/png-shadow-512/GitHub-Codespaces.png" alt="GitHub Codesapces" title="GitHub Codesapces" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/NuGet.svg" alt="Nuget" title="Nuget" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/NPM.svg" alt="NPM" title="NPM" /></td>
-	</tr>
-</table>
+</details>
 
-#### Others 
+<details open>
+<summary><strong>Backend & Data</strong></summary>
+<br>
 
-<table style='border: 0px'>
-	<tr>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/png-shadow-512/Powershell.png" alt="PowerShell" title="PowerShell" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Postman.svg" alt="Postman" title="Postman" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Jira.svg" alt="Jira" title="Jira" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Jira-Align.svg" alt="Jira Software" title="Jira Software" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Confluence.svg" alt="Confluence" title="Confluence" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/Swagger.svg" alt="Swagger" title="Swagger" /></td>
-		<td><img height="24" width="24" src="https://cdn.simpleicons.org/Diagrams.Net/F08705" alt="DrawIO" title="DrawIO" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/D3.js.svg" alt="D3 js" title="D3 js" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/XML.svg" alt="XML" title="XML" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/png-shadow-512/YAML.png" alt="YAML" title="YAML" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/png-shadow-512/JSON.png" alt="JSON" title="JSON" /></td>
-		<td><img height="24" width="24" src="https://cdn.simpleicons.org/JsonWebTokens/FFFFFF" alt="JSON Web Tokens" title="JSON Web Tokens" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/SonarQube.svg" alt="SonarQube" title="SonarQube" /></td>
-		<td><img height="24" width="24" src="https://icon.icepanel.io/Technology/svg/ESLint.svg" alt="ESLint" title="ESLint" /></td>
-	</tr>
-</table>
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
+</details>
 
-## :recycle: Fuera de la programación 
+<details open>
+<summary><strong>Cloud & Tools</strong></summary>
+<br>
 
-:memo: Actualmente estoy estudiando Azure DevOps para examinarme de la certificación de Microsoft AZ-400. 
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=173647)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
-:bicyclist::soccer::bowling:  Me gusta hacer deporte como jugar al futbol, salir a montar en bici por el campo, entre otros...
+</details>
 
-:evergreen_tree::palm_tree::city_sunrise::sunrise_over_mountains:  Me encanta viajar y conocer lugares nuevos, tanto dentro como fuera del país.
+---
 
-:video_game::black_joker::game_die: Disfruto jugando a videojuegos de todo tipo (plataformas, shooters, mundo abierto, ...), a las cartas o juegos de mesa. Otra afición que tengo es la lectura de ciencia ficción.
+## Featured Projects
 
-:soccer:
- Me considero un vikingo, ¡Hala Madrid!
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [AnalizerProject](https://github.com/CousiGoico/AnalizerProject) | Tool for analyzing other projects, their methods, and source code. | C# |
+| [AzureDevOpsWorkItemAPI](https://github.com/CousiGoico/AzureDevOpsWorkItemAPI) | Integration and connection test using the Azure DevOps API. | C#, Azure DevOps |
+| [BlazorControls](https://github.com/CousiGoico/BlazorControls) | Collection of examples and controls built with Blazor. | C#, Blazor, HTML, CSS |
+| [Angular](https://github.com/CousiGoico/Angular) | Learning and testing repository for Angular and TypeScript. | Angular, TypeScript |
+| [RabbitMQ](https://github.com/CousiGoico/RabbitMQ) | Proof of concept for message-based communication in .NET applications. | C#, RabbitMQ |
+| [PowerShellScripts](https://github.com/CousiGoico/PowerShellScripts) | Collection of scripts and utilities built with PowerShell. | PowerShell |
 
-##  Repositories
+---
 
-<ul>
-	<li>
-		<a href="https://github.com/CousiGoico/AnalizerProject">AnalizerProject</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-			</tr>
-		</table>
-		<div>Proyecto para analizar otros proyectos, sus métodos y código.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/Angular">Angular</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" title="TypeScript" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de codigo y pruebas.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/AngularChangeLog">AngularChangeLog</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" title="TypeScript" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/sass/CC6699" alt="SCSS" title="SCSS" /></td>
-			</tr>
-		</table>
-		<div>Proyecto de prueba para la verificación de librería que genera ChangeLogs en Angular.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/AngularHandleError">AngularHandleError</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" title="TypeScript" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/sass/CC6699" alt="SCSS" title="SCSS" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-			</tr>
-		</table>
-		<div>Proyecto de prueba para la verificación de librería que gestiona y administra incidencias en Angular.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/AngularMaterialChangeTheme">AngularMaterialChangeTheme</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" title="TypeScript" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/sass/CC6699" alt="SCSS" title="SCSS" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de prueba para realizar preubas sobre el cambio de temas en Angular.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/AzureDevOpsWorkItemAPI">AzureDevOpsWorkItemAPI</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de pruebas de conexión con la API de Azure DevOps.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/BlazorApp4">BlazorApp4</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de codigo y pruebas en Blazor.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/BlazorControls">BlazorControls</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de controles en Blazor.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/BlazorWasm">BlazorWasm</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de codigo y pruebas de WebAssembly para Blazor.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/Calculadora">Calculadora</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" title="TypeScript" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-			</tr>
-		</table>
-		<div>Proyecto calculadora en web.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/ChangeSettings">ChangeSettings</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de codigo y pruebas.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/ConvertBytesBase64">ConvertBytesBase64</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-			</tr>
-		</table>
-		<div>Proyecto de conversión entre bytes a base 64.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/CousiGoico">CousiGoico</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/png-shadow-512/GitHub.png" alt="GitHub" title="GitHub" /></td>
-			</tr>
-		</table>
-		<div>Mi perfil en GitHub.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/cousigoico.github.io">cousigoico.github.io</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" title="JavaScript" /></td>
-			</tr>
-		</table>
-		<div>Portfolio.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/GraphsAndNotes">GraphsAndNotes</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/D3.js.svg" alt="D3 js" title="D3 js" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de gráficos y notas.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/HTML-CSS-JS">HTML-CSS-JS</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" title="JavaScript" /></td>
-			</tr>
-		</table>
-		<div>Proyecto de ejemplos de controles web.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/hugo-theme-dream">hugo-theme-dream</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" title="JavaScript" /></td>
-			</tr>
-		</table>
-		<div>Tema Dream para Hugo (fork).</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/InvisibleFriend">InvisibleFriend</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/HTML5.svg" alt="HTML 5" title="HTML 5" /></td>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/JavaScript.svg" alt="JavaScript" title="JavaScript" /></td>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/CSS3.svg" alt="CSS 3" title="CSS 3" /></td>
-			</tr>
-		</table>
-		<div>Invisible friend game.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/Jasmine-Karma">Jasmine-Karma</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" title="JavaScript" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de codigo y pruebas.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/Notes">Notes</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" title="Markdown" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de notas.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/PeriodicTableHTML">PeriodicTableHTML</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" title="JavaScript" /></td>
-			</tr>
-		</table>
-		<div>Tabla periodica con todos los tags de HTML.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/PowerShellScripts">PowerShellScripts</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/png-shadow-512/Powershell.png" alt="PowerShell" title="PowerShell" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de scripts en PowerShell.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/Projects">Projects</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" title="JavaScript" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-			</tr>
-		</table>
-		<div>Hola mundo.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/RabbitMQ">RabbitMQ</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-			</tr>
-		</table>
-		<div>Repositorio PoC de RabbitMQ.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/Swagger">Swagger</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de PoC de Swagger.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/TestingAngularApp">TestingAngularApp</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" title="TypeScript" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de pruebas en Angular.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/UnitTests">UnitTests</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-				<td><img height="18" width="18" src="https://icon.icepanel.io/Technology/svg/C%23-%28CSharp%29.svg" alt="C#" title="C#" /></td>
-			</tr>
-		</table>
-		<div>Repositorio de test unitarios.</div>
-	</li>
-	<li>
-		<a href="https://github.com/CousiGoico/videoclub">videoclub</a>
-		<table>
-			<tr>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" title="TypeScript" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" /></td>
-				<td><img height="18" width="18" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS" title="CSS" /></td>
-			</tr>
-		</table>
-		<div>Proyecto de prueba de Videoclub.</div>
-	</li>
-</ul>
+## GitHub Activity
 
-## 🔗 Enlaces
-[![Web](https://img.shields.io/badge/c0us1.net-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://c0us1.net/) <br />
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fco-javier-cousi%C3%B1o/)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=CousiGoico&show_icons=true&theme=transparent&hide_border=true&show=reviews,prs_merged,prs_merged_percentage" alt="Javier Cousiño's GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CousiGoico&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Javier Cousiño's primary programming languages" />
+</p>
 
-## 📈 Estadísticas
+---
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cousigoico&layout=compact&theme=dark)](https://github.com/cousigoico?tab=repositories)
+## Beyond Coding
 
-
-##
+- Football and cycling
+- Traveling and discovering new places
+- Video games, card games, and board games
+- Science fiction
+- Real Madrid supporter - ¡Hala Madrid!
