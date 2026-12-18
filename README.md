@@ -1,8 +1,8 @@
 # Hi, I'm Javier Cousiño 👋
 
-### Full-Stack Developer | .NET & ASP.NET Core | Blazor | Azure
+### Software Architect | .NET & ASP.NET Core | Blazor | Azure | AI
 
-I'm a Full-Stack Developer at **Capgemini - Sogeti**, focused on building maintainable and accessible web applications across the frontend and backend.
+I'm a Software Architect at **Capgemini - Sogeti**, focused on designing maintainable and scalable web applications across the frontend and backend.
 
 I enjoy working throughout the software development lifecycle and am especially comfortable with **C#, ASP.NET, Blazor, JavaScript, and CSS**. I use GitHub to explore technologies, prototype ideas, and share practical experiments.
 
@@ -13,7 +13,7 @@ I enjoy working throughout the software development lifecycle and am especially 
 
 ## About Me
 
-- Full-Stack Developer at **Capgemini - Sogeti**
+- Software Architect at **Capgemini - Sogeti**
 - Developing applications with the **.NET / ASP.NET / Blazor** ecosystem
 - Building web interfaces with Angular, JavaScript, and TypeScript
 - Working with Azure, Azure DevOps, SQL databases, APIs, and Git
